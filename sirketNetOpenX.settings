@@ -1,0 +1,24 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="DocProje" GeneratedClassName="sirketNetOpenX">
+  <Profiles />
+  <Settings>
+    <Setting Name="dbName" Type="System.String" Scope="User">
+      <Value Profile="(Default)">DONANIMURETIM</Value>
+    </Setting>
+    <Setting Name="vtUserName" Type="System.String" Scope="User">
+      <Value Profile="(Default)">TEMELSET</Value>
+    </Setting>
+    <Setting Name="vtUserPsw" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="netsisUserName" Type="System.String" Scope="User">
+      <Value Profile="(Default)">netsis</Value>
+    </Setting>
+    <Setting Name="netsisUserPsw" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Cm1521*.</Value>
+    </Setting>
+    <Setting Name="branch" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">0</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

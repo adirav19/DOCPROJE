@@ -1,0 +1,144 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SERVER\\Desktop\\TEST\\DOCPROJE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0370ADE5-F8BB-49E4-BC94-1C1A4487A531}|DocProje.csproj|c:\\users\\server\\desktop\\test\\docproje\\frmanamenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0370ADE5-F8BB-49E4-BC94-1C1A4487A531}|DocProje.csproj|solutionrelative:frmanamenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0370ADE5-F8BB-49E4-BC94-1C1A4487A531}|DocProje.csproj|c:\\users\\server\\desktop\\test\\docproje\\frmanamenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0370ADE5-F8BB-49E4-BC94-1C1A4487A531}|DocProje.csproj|solutionrelative:frmanamenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0370ADE5-F8BB-49E4-BC94-1C1A4487A531}|DocProje.csproj|c:\\users\\server\\desktop\\test\\docproje\\frmnetopenxrest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0370ADE5-F8BB-49E4-BC94-1C1A4487A531}|DocProje.csproj|solutionrelative:frmnetopenxrest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0370ADE5-F8BB-49E4-BC94-1C1A4487A531}|DocProje.csproj|c:\\users\\server\\desktop\\test\\docproje\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0370ADE5-F8BB-49E4-BC94-1C1A4487A531}|DocProje.csproj|solutionrelative:global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0370ADE5-F8BB-49E4-BC94-1C1A4487A531}|DocProje.csproj|c:\\users\\server\\desktop\\test\\docproje\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0370ADE5-F8BB-49E4-BC94-1C1A4487A531}|DocProje.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0370ADE5-F8BB-49E4-BC94-1C1A4487A531}|DocProje.csproj|c:\\users\\server\\desktop\\test\\docproje\\sirketnetopenx.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{0370ADE5-F8BB-49E4-BC94-1C1A4487A531}|DocProje.csproj|solutionrelative:sirketnetopenx.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0370ADE5-F8BB-49E4-BC94-1C1A4487A531}|DocProje.csproj|c:\\users\\server\\desktop\\test\\docproje\\sirketnetopenxrest.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{0370ADE5-F8BB-49E4-BC94-1C1A4487A531}|DocProje.csproj|solutionrelative:sirketnetopenxrest.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmAnaMenu.cs",
+              "DocumentMoniker": "C:\\Users\\SERVER\\Desktop\\TEST\\DOCPROJE\\frmAnaMenu.cs",
+              "RelativeDocumentMoniker": "frmAnaMenu.cs",
+              "ToolTip": "C:\\Users\\SERVER\\Desktop\\TEST\\DOCPROJE\\frmAnaMenu.cs*",
+              "RelativeToolTip": "frmAnaMenu.cs*",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwBkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:35:15.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmAnaMenu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\SERVER\\Desktop\\TEST\\DOCPROJE\\frmAnaMenu.cs",
+              "RelativeDocumentMoniker": "frmAnaMenu.cs",
+              "ToolTip": "C:\\Users\\SERVER\\Desktop\\TEST\\DOCPROJE\\frmAnaMenu.cs [Design]*",
+              "RelativeToolTip": "frmAnaMenu.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:34:53.111Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmNetOpenXREST.cs",
+              "DocumentMoniker": "C:\\Users\\SERVER\\Desktop\\TEST\\DOCPROJE\\frmNetOpenXREST.cs",
+              "RelativeDocumentMoniker": "frmNetOpenXREST.cs",
+              "ToolTip": "C:\\Users\\SERVER\\Desktop\\TEST\\DOCPROJE\\frmNetOpenXREST.cs",
+              "RelativeToolTip": "frmNetOpenXREST.cs",
+              "ViewState": "AgIAAAoDAAAAAAAAAAAuwAwBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:33:51.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SERVER\\Desktop\\TEST\\DOCPROJE\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\SERVER\\Desktop\\TEST\\DOCPROJE\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:12:01.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Global.cs",
+              "DocumentMoniker": "C:\\Users\\SERVER\\Desktop\\TEST\\DOCPROJE\\Global.cs",
+              "RelativeDocumentMoniker": "Global.cs",
+              "ToolTip": "C:\\Users\\SERVER\\Desktop\\TEST\\DOCPROJE\\Global.cs",
+              "RelativeToolTip": "Global.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA6wAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:07:38.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "sirketNetOpenX.settings",
+              "DocumentMoniker": "C:\\Users\\SERVER\\Desktop\\TEST\\DOCPROJE\\sirketNetOpenX.settings",
+              "RelativeDocumentMoniker": "sirketNetOpenX.settings",
+              "ToolTip": "C:\\Users\\SERVER\\Desktop\\TEST\\DOCPROJE\\sirketNetOpenX.settings",
+              "RelativeToolTip": "sirketNetOpenX.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2025-11-19T09:07:06.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "sirketNetOpenXREST.settings",
+              "DocumentMoniker": "C:\\Users\\SERVER\\Desktop\\TEST\\DOCPROJE\\sirketNetOpenXREST.settings",
+              "RelativeDocumentMoniker": "sirketNetOpenXREST.settings",
+              "ToolTip": "C:\\Users\\SERVER\\Desktop\\TEST\\DOCPROJE\\sirketNetOpenXREST.settings",
+              "RelativeToolTip": "sirketNetOpenXREST.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2025-11-19T09:06:07.413Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
